@@ -1,0 +1,20 @@
+# Core dependencies for web scraping
+requests>=2.31.0
+schedule>=1.2.0
+
+# Data handling and utilities
+python-dateutil>=2.8.2
+
+# Optional dependencies for enhanced functionality
+beautifulsoup4>=4.12.0  # For HTML parsing if needed
+lxml>=4.9.0             # XML/HTML parser
+urllib3>=2.0.0          # HTTP library (usually comes with requests)
+
+# Development and testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0           # Code formatter
+flake8>=6.0.0           # Linting
+
+# Logging and monitoring (optional)
+colorlog>=6.7.0         # Colored logging output
